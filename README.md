@@ -9,3 +9,6 @@ I’m a Sport Management graduate student at Old Dominion University, focused on
 
 ## Career Goal
 I’m working toward a career in college football scouting, recruiting, and roster management.
+
+## How to reach me
+https://www.linkedin.com/in/lloyd-a-gill-sr/
