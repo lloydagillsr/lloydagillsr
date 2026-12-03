@@ -6,7 +6,7 @@
 
 ## 🏈 About Me
 
-I’m a Sport Management graduate student at Old Dominion University focused on sport analytics and college football. After 21 years in the U.S. Navy, I bring leadership, discipline, and a mission-focused approach to my work.
+I’m a Sport Management graduate student at Old Dominion University, focused on sport analytics and college football. I also hold a Bachelor of Science in Accounting from the University of Maryland Global Campus. After 21 years in the U.S. Navy, I bring leadership, discipline, and a mission-focused approach to my work.
 
 I’m learning to use data to explore player and team statistics, playcalling tendencies, recruiting, roster construction, and game strategy. I enjoy finding patterns in football data and sharing what I learn through clear visualizations.
 
