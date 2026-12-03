@@ -1,7 +1,7 @@
 # Hi there, I’m Lloyd 👋
 
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=2E9EF7&center=true&vCenter=true&width=600&lines=Sport+Analytics+%7C+College+Football;Turn+Data+into+Decisions;Recruiting+%7C+Scouting+%7C+Roster+Strategy" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=2E9EF7&center=true&vCenter=true&width=600&lines=Sport+Analytics+%7C+College+Football;Aspiring+Football+Data+Analyst;Turn+Data+into+Decisions;Recruiting+%7C+Scouting+%7C+Roster+Strategy" alt="Typing SVG" />
 </div>
 
 ## 🏈 About Me
