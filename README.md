@@ -1,14 +1,14 @@
 # Hi there, I’m Lloyd 👋
 
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=2E9EF7&center=true&vCenter=true&width=600&lines=Sport+Analytics+%7C+College+Football;Aspiring+Football+Data+Analysis;Recruiting+%7C+Scouting+%7C+Roster+Construction" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=2E9EF7&center=true&vCenter=true&width=600&lines=Sport+Analytics+%7C+College+Football;Turn+Data+into+Decisions;Recruiting+%7C+Scouting+%7C+Roster+Strategy" alt="Typing SVG" />
 </div>
 
 ## 🏈 About Me
 
 I’m a Sport Management graduate student at Old Dominion University, focused on sport analytics and college football. I also hold a Bachelor of Science in Accounting from the University of Maryland Global Campus. After 21 years in the U.S. Navy, I bring leadership, discipline, and a mission-focused approach to my work.
 
-I’m learning to use data to explore player and team statistics, playcalling tendencies, recruiting, roster construction, and game strategy. I enjoy finding patterns in football data and sharing what I learn through clear visualizations.
+I’m learning to use data to evaluate player and team performance, playcalling tendencies, recruiting, and roster needs. My goal is to turn those findings into useful insights that help coaches and football leaders make informed decisions.
 
 ## 🔎 Areas of Interest
 
@@ -16,7 +16,7 @@ I’m learning to use data to explore player and team statistics, playcalling te
 - Playcalling and situational tendencies
 - Recruiting, scouting, and roster construction
 - Opponent analysis and game strategy
-- Football data visualization
+- Using analytics to support football decisions
 
 ## 🛠️ Tools I’m Learning
 
@@ -30,8 +30,8 @@ I’m learning to use data to explore player and team statistics, playcalling te
 
 ## 📊 Project Work
 
-My projects explore college football data, including recruiting, rosters, player statistics, attendance, and team performance. I’m building my skills in data preparation, analysis, and visualization as I work with these topics.
+My projects explore college football data, including recruiting, rosters, player statistics, attendance, and team performance. I’m building my skills in data preparation, analysis, and visualization to make findings easier to understand and apply.
 
 ## 🎯 Career Goal
 
-I’m working toward a career in college football scouting, recruiting, and roster management, where I hope to use analytics to support personnel and strategic decisions.
+I aspire to become a college football decision-maker who uses sport analytics to guide scouting, recruiting, roster management, and football strategy.
